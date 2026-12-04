@@ -1,0 +1,14 @@
+{
+  "name": "practice-code",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/three": "0.150.1",
+    "typescript": "5.9.3"
+  }
+}
